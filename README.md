@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./ascii-bloom-hero.svg" width="520" alt="Minimal ASCII flower" />
+  <img src="./ascii-flower-art.svg" width="470" alt="Dense ASCII flower in blue and violet" />
 </p>
 
 <p align="center">
