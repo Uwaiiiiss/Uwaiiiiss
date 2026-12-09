@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./ascii-bloom-hero.svg" width="520" alt="Minimal ASCII flower" />
+  <img src="./ascii-flower-art.svg" width="470" alt="Dense ASCII flower in blue and violet" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1200&color=E6EDF3&center=true&vCenter=true&width=520&lines=hi%2C+i'm+mohammad;planting+ideas%2C+watching+them+grow;usually+up+way+too+late;thanks+for+stopping+by" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1200&color=E6EDF3&center=true&vCenter=true&width=520&lines=hi%2C+i'm+uwais;planting+ideas%2C+watching+them+grow;usually+up+way+too+late;thanks+for+stopping+by" alt="Typing SVG" />
   </a>
 </p>
 
