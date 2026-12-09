@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./ascii-moon-hero.svg" width="640" alt="ASCII crescent moon" />
+  <img src="./ascii-moon-hero.svg" width="660" alt="Animated night sky with ASCII crescent moon" />
 </p>
 
 <p align="center">
@@ -8,7 +8,9 @@
   </a>
 </p>
 
----
+<p align="center">
+  <img src="./starfield-divider.svg" width="840" alt="" />
+</p>
 
 ### a bit about me
 
@@ -16,9 +18,19 @@
 - 🌙 most productive after midnight
 - 📫 open to collaborations — find me right here on [GitHub](https://github.com/Uwaiiiiss)
 
-**tools I use:** Python • JavaScript • HTML • CSS • Git
+<p align="center">
+  <img src="./starfield-divider.svg" width="840" alt="" />
+</p>
 
----
+### tools I reach for
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,vscode&theme=dark" alt="Python, JavaScript, HTML, CSS, Git, VS Code" />
+</p>
+
+<p align="center">
+  <img src="./starfield-divider.svg" width="840" alt="" />
+</p>
 
 ### 🐍 my contributions, being eaten
 
@@ -28,6 +40,10 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Uwaiiiiss/Uwaiiiiss/output/github-contribution-grid-snake-light.svg" />
     <img src="https://raw.githubusercontent.com/Uwaiiiiss/Uwaiiiiss/output/github-contribution-grid-snake.svg" alt="Contribution snake" />
   </picture>
+</p>
+
+<p align="center">
+  <sub>made with ☕ and too many late nights 🌙</sub>
 </p>
 
 <!---
