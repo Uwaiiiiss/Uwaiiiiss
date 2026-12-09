@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./ascii-flower-art.svg" width="470" alt="Dense ASCII flower in blue and violet" />
+  <img src="./lily-bloom.gif" width="450" alt="Particle lily bloom" />
 </p>
 
 <p align="center">
