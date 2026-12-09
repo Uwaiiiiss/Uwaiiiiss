@@ -1,25 +1,25 @@
 <p align="center">
-  <img src="./ascii-moon-hero.svg" width="660" alt="Animated night sky with ASCII crescent moon" />
+  <img src="./ascii-flower-hero.svg" width="560" alt="Shimmering ASCII flower" />
 </p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=A5B4FC&center=true&vCenter=true&width=540&lines=hi%2C+i'm+mohammad+%F0%9F%91%8B;i+like+making+things+for+the+web;usually+up+way+too+late;thanks+for+stopping+by" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=F9A8D4&center=true&vCenter=true&width=540&lines=hi%2C+i'm+mohammad+%F0%9F%91%8B;planting+ideas%2C+watching+them+grow;usually+up+way+too+late;thanks+for+stopping+by" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="./starfield-divider.svg" width="840" alt="" />
+  <img src="./petal-divider.svg" width="840" alt="" />
 </p>
 
 ### a bit about me
 
-- 🔭 building small web projects and learning as I go
+- 🌱 growing my skills one project at a time
 - 🌙 most productive after midnight
 - 📫 open to collaborations — find me right here on [GitHub](https://github.com/Uwaiiiiss)
 
 <p align="center">
-  <img src="./starfield-divider.svg" width="840" alt="" />
+  <img src="./petal-divider.svg" width="840" alt="" />
 </p>
 
 ### tools I reach for
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="./starfield-divider.svg" width="840" alt="" />
+  <img src="./petal-divider.svg" width="840" alt="" />
 </p>
 
 ### 🐍 my contributions, being eaten
@@ -43,7 +43,7 @@
 </p>
 
 <p align="center">
-  <sub>made with ☕ and too many late nights 🌙</sub>
+  <sub>made with ☕ and too many late nights 🌱</sub>
 </p>
 
 <!---

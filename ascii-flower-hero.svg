@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="556" viewBox="0 0 640 556" role="img" aria-label="Shimmering ASCII flower">
+<defs>
+<radialGradient id="bloomGlow" cx="0.5" cy="0.5" r="0.5">
+  <stop offset="0" stop-color="#ec4899" stop-opacity="0.14"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="shimGrad" x1="0" y1="0" x2="1" y2="0" gradientTransform="rotate(18 0.5 0.5)">
+  <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+  <stop offset="0.42" stop-color="#fff" stop-opacity="0"/>
+  <stop offset="0.5" stop-color="#fff" stop-opacity="1"/>
+  <stop offset="0.58" stop-color="#fff" stop-opacity="0"/>
+  <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+</linearGradient>
+<mask id="shim" maskUnits="userSpaceOnUse" x="-640" y="0" width="1920" height="556">
+  <rect x="-640" y="0" width="640" height="556" fill="url(#shimGrad)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="1280 0" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+</mask>
+<filter id="softglow" x="-40%" y="-40%" width="180%" height="180%">
+  <feGaussianBlur stdDeviation="2.2" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<clipPath id="panel"><rect x="1" y="1" width="638" height="554" rx="18"/></clipPath>
+</defs>
+<rect x="1" y="1" width="638" height="554" rx="18" fill="#0a100d" stroke="#2c3b33" stroke-width="1"/>
+<g clip-path="url(#panel)">
+<circle cx="320" cy="150" r="185" fill="url(#bloomGlow)">
+  <animate attributeName="opacity" values="0.8;1;0.8" dur="6s" repeatCount="indefinite"/>
+</circle>
+<text x="0" y="0" font-family="monospace" font-size="10" fill="#f9a8d4" opacity="0.5">✿<animateMotion dur="13s" begin="8.6s" repeatCount="indefinite" path="M 108 -15 q -25 130 -8 270 q 18 130 -2 290"/><animate attributeName="opacity" values="0;0.5;0.5;0" keyTimes="0;0.15;0.8;1" dur="13s" begin="8.6s" repeatCount="indefinite"/></text>
+<text x="0" y="0" font-family="monospace" font-size="12" fill="#f9a8d4" opacity="0.5">✿<animateMotion dur="9s" begin="0.2s" repeatCount="indefinite" path="M 184 -15 q -25 130 -8 270 q 18 130 -2 290"/><animate attributeName="opacity" values="0;0.5;0.5;0" keyTimes="0;0.15;0.8;1" dur="9s" begin="0.2s" repeatCount="indefinite"/></text>
+<text x="0" y="0" font-family="monospace" font-size="11" fill="#f9a8d4" opacity="0.65">✿<animateMotion dur="9s" begin="8.4s" repeatCount="indefinite" path="M 280 -15 q 25 130 8 270 q -18 130 2 290"/><animate attributeName="opacity" values="0;0.65;0.65;0" keyTimes="0;0.15;0.8;1" dur="9s" begin="8.4s" repeatCount="indefinite"/></text>
+<text x="0" y="0" font-family="monospace" font-size="12" fill="#f9a8d4" opacity="0.5">✿<animateMotion dur="9s" begin="7.7s" repeatCount="indefinite" path="M 390 -15 q -25 130 -8 270 q 18 130 -2 290"/><animate attributeName="opacity" values="0;0.5;0.5;0" keyTimes="0;0.15;0.8;1" dur="9s" begin="7.7s" repeatCount="indefinite"/></text>
+<text x="0" y="0" font-family="monospace" font-size="10" fill="#f9a8d4" opacity="0.65">✿<animateMotion dur="11s" begin="8.4s" repeatCount="indefinite" path="M 479 -15 q 25 130 8 270 q -18 130 2 290"/><animate attributeName="opacity" values="0;0.65;0.65;0" keyTimes="0;0.15;0.8;1" dur="11s" begin="8.4s" repeatCount="indefinite"/></text>
+<text x="0" y="0" font-family="monospace" font-size="10" fill="#f9a8d4" opacity="0.65">✿<animateMotion dur="15s" begin="2.8s" repeatCount="indefinite" path="M 573 -15 q -25 130 -8 270 q 18 130 -2 290"/><animate attributeName="opacity" values="0;0.65;0.65;0" keyTimes="0;0.15;0.8;1" dur="15s" begin="2.8s" repeatCount="indefinite"/></text>
+<g><animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" dur="7s" repeatCount="indefinite"/>
+<text x="96.0" y="64.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                       %+=#           #=+#</text>
+<text x="96.0" y="76.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                       #=+++         =*+=#</text>
+<text x="96.0" y="88.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                        =+*++@     #++++=</text>
+<text x="96.0" y="100.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                        %+*+*+#   #*%*+=@</text>
+<text x="96.0" y="112.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                         %*+%%+   *%%**@</text>
+<text x="96.0" y="124.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                          #*%**+ *%%%*#</text>
+<text x="96.0" y="136.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                            *##%+%%%*</text>
+<text x="96.0" y="148.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                 %#+=++=+*++@#&amp;@#@@%@++=*=++==@@</text>
+<text x="96.0" y="160.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">               %=++++%%*##*#%&amp;@@#@&amp;%#%%*%%*+++*+=#</text>
+<text x="96.0" y="172.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                #+=++++%++***%&amp;@%&amp;#@******+++=+=#</text>
+<text x="96.0" y="184.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                            +%#%###%+</text>
+<text x="96.0" y="196.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                           +%#%+%+%#*=</text>
+<text x="96.0" y="208.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                          =*%%*@ #*%%*+</text>
+<text x="96.0" y="220.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                         +%%*%=   =**+*+</text>
+<text x="96.0" y="232.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                        =+***=     -+%=+-</text>
+<text x="96.0" y="244.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                       @=++*@       #+=*=%</text>
+<text x="96.0" y="256.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                       @===           ==+#</text>
+<text x="96.0" y="268.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#a34f76">                        #               %</text>
+<text x="96.0" y="280.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                                |</text>
+<text x="96.0" y="292.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                                |</text>
+<text x="96.0" y="304.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                                |</text>
+<text x="96.0" y="316.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                                |</text>
+<text x="96.0" y="328.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                                (</text>
+<text x="96.0" y="340.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                                |</text>
+<text x="96.0" y="352.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                 -*--********-* |</text>
+<text x="96.0" y="364.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                 -****-*****-*  (</text>
+<text x="96.0" y="376.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                                |</text>
+<text x="96.0" y="388.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                                |  ++:++:++++++</text>
+<text x="96.0" y="400.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                                | %%%%%++%+%++%+</text>
+<text x="96.0" y="412.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                                |</text>
+<text x="96.0" y="424.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                                |</text>
+<text x="96.0" y="436.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                                |</text>
+<text x="96.0" y="448.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                                |</text>
+<text x="96.0" y="460.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#3f7d5f">                                |</text>
+</g>
+<g mask="shim"><animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" dur="7s" repeatCount="indefinite"/>
+<text x="96.0" y="64.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                       %+=#           #=+#</text>
+<text x="96.0" y="76.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                       #=+++         =*+=#</text>
+<text x="96.0" y="88.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                        =+*++@     #++++=</text>
+<text x="96.0" y="100.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                        %+*+*+#   #*%*+=@</text>
+<text x="96.0" y="112.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                         %*+%%+   *%%**@</text>
+<text x="96.0" y="124.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                          #*%**+ *%%%*#</text>
+<text x="96.0" y="136.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                            *##%+%%%*</text>
+<text x="96.0" y="148.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                 %#+=++=+*++@#&amp;@#@@%@++=*=++==@@</text>
+<text x="96.0" y="160.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">               %=++++%%*##*#%&amp;@@#@&amp;%#%%*%%*+++*+=#</text>
+<text x="96.0" y="172.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                #+=++++%++***%&amp;@%&amp;#@******+++=+=#</text>
+<text x="96.0" y="184.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                            +%#%###%+</text>
+<text x="96.0" y="196.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                           +%#%+%+%#*=</text>
+<text x="96.0" y="208.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                          =*%%*@ #*%%*+</text>
+<text x="96.0" y="220.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                         +%%*%=   =**+*+</text>
+<text x="96.0" y="232.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                        =+***=     -+%=+-</text>
+<text x="96.0" y="244.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                       @=++*@       #+=*=%</text>
+<text x="96.0" y="256.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                       @===           ==+#</text>
+<text x="96.0" y="268.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#ffd6ea">                        #               %</text>
+<text x="96.0" y="280.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                                |</text>
+<text x="96.0" y="292.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                                |</text>
+<text x="96.0" y="304.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                                |</text>
+<text x="96.0" y="316.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                                |</text>
+<text x="96.0" y="328.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                                (</text>
+<text x="96.0" y="340.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                                |</text>
+<text x="96.0" y="352.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                 -*--********-* |</text>
+<text x="96.0" y="364.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                 -****-*****-*  (</text>
+<text x="96.0" y="376.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                                |</text>
+<text x="96.0" y="388.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                                |  ++:++:++++++</text>
+<text x="96.0" y="400.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                                | %%%%%++%+%++%+</text>
+<text x="96.0" y="412.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                                |</text>
+<text x="96.0" y="424.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                                |</text>
+<text x="96.0" y="436.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                                |</text>
+<text x="96.0" y="448.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                                |</text>
+<text x="96.0" y="460.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="13" font-weight="bold" fill="#d8ffe9">                                |</text>
+</g>
+<text x="320" y="500" text-anchor="middle" font-family="'Courier New', monospace" font-size="30" font-weight="bold" letter-spacing="6" fill="#ffd6ea" filter="url(#softglow)">MOHAMMAD UWAIS</text>
+<text x="320" y="528" text-anchor="middle" font-family="'Courier New', monospace" font-size="14" fill="#7d9488">$ growing, one commit at a time<tspan fill="#86efac">_<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></tspan></text>
+</g>
+</svg>
