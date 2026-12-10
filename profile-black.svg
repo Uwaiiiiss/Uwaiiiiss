@@ -477,32 +477,6 @@
 <text x="457.0" y="2017.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a259ff"> ▀█████████████               </text>
 <text x="457.0" y="2024.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a259ff">   ▀▀██████████               </text>
 </g>
-<text x="520" y="2050.2" text-anchor="middle" font-family="'Courier New', monospace" font-size="11.5" letter-spacing="2" fill="#c9d4ee" opacity="0">figma<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.74;0.86;1" dur="2.4s" fill="freeze"/></text>
-<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.74;0.84;1" dur="2.4s" fill="freeze"/>
-<text x="628.4" y="1865.4" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">       ▄▄▄▄████████████████████████▄▄▄▄       </text>
-<text x="628.4" y="1872.8" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">    ▄████████████████████████████████████▄    </text>
-<text x="628.4" y="1880.2" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">  ▄████▀                              ▀████▄  </text>
-<text x="628.4" y="1887.6" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6"> ▄███▀                                  ▀███▄ </text>
-<text x="628.4" y="1895.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6"> ███                                      ███ </text>
-<text x="628.4" y="1902.4" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">▄███       ▄▄█▄▄              ▄▄█▄▄       ███▄</text>
-<text x="628.4" y="1909.8" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████      ▄██████▄          ▄██████▄      ████</text>
-<text x="628.4" y="1917.2" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████       ████████▄      ▄████████       ████</text>
-<text x="628.4" y="1924.6" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████        ▀████████▄  ▄████████▀        ████</text>
-<text x="628.4" y="1932.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████          ▀████████████████▀          ████</text>
-<text x="628.4" y="1939.4" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████            ▀████████████▀            ████</text>
-<text x="628.4" y="1946.8" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████              ██████████              ████</text>
-<text x="628.4" y="1954.2" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████            ▄████████████▄            ████</text>
-<text x="628.4" y="1961.6" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████          ▄████████████████▄          ████</text>
-<text x="628.4" y="1969.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████        ▄████████▀  ▀████████▄        ████</text>
-<text x="628.4" y="1976.4" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████       ████████▀      ▀████████       ████</text>
-<text x="628.4" y="1983.8" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████      ▀██████▀          ▀██████▀      ████</text>
-<text x="628.4" y="1991.2" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">▀███       ▀▀█▀▀              ▀▀█▀▀       ███▀</text>
-<text x="628.4" y="1998.6" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6"> ███                                      ███ </text>
-<text x="628.4" y="2006.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6"> ▀███▄                                  ▄███▀ </text>
-<text x="628.4" y="2013.4" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">  ▀████▄                              ▄████▀  </text>
-<text x="628.4" y="2020.8" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">    ▀████████████████████████████████████▀    </text>
-<text x="628.4" y="2028.2" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">       ▀▀▀▀████████████████████████▀▀▀▀       </text>
-</g>
 <text x="725" y="2050.2" text-anchor="middle" font-family="'Courier New', monospace" font-size="11.5" letter-spacing="2" fill="#c9d4ee" opacity="0">capcut<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.78;0.90;1" dur="2.4s" fill="freeze"/></text>
 <g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.78;0.88;1" dur="2.4s" fill="freeze"/>
 <text x="3.4" y="2097.9" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#f05033">                     ▄██▄                     </text>
@@ -525,80 +499,31 @@
 <text x="3.4" y="2223.7" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#f05033">                   ▀██████▀                   </text>
 <text x="3.4" y="2231.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#f05033">                     ▀██▀                     </text>
 </g>
-<text x="100" y="2264.2" text-anchor="middle" font-family="'Courier New', monospace" font-size="11.5" letter-spacing="2" fill="#c9d4ee" opacity="0">git<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.82;0.94;1" dur="2.4s" fill="freeze"/></text>
-<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.82;0.92;1" dur="2.4s" fill="freeze"/>
-<text x="213.4" y="2090.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">                      ▄▄                      </text>
-<text x="213.4" y="2097.9" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">                     ████                     </text>
-<text x="213.4" y="2105.3" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">                  ▄████████▄                  </text>
-<text x="213.4" y="2112.7" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">              ▄▄██████████████▄▄              </text>
-<text x="213.4" y="2120.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">          ▄▄██████▀▀ ████ ▀▀██████▄▄          </text>
-<text x="213.4" y="2127.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">    ▄██▄███████▀     ████     ▀███████▄██▄    </text>
-<text x="213.4" y="2134.9" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">    ▀███████▀        ████        ▀███████▀    </text>
-<text x="213.4" y="2142.3" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">      ████████▄▄     ████     ▄▄████████      </text>
-<text x="213.4" y="2149.7" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">      ████ ▀▀█████▄▄ ████ ▄▄█████▀▀ ████      </text>
-<text x="213.4" y="2157.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">      ████     ▀▀████████████▀▀     ████      </text>
-<text x="213.4" y="2164.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">      ████         ████████         ████      </text>
-<text x="213.4" y="2171.9" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">      ████     ▄▄████████████▄▄     ████      </text>
-<text x="213.4" y="2179.3" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">      ████ ▄▄█████▀▀ ████ ▀▀█████▄▄ ████      </text>
-<text x="213.4" y="2186.7" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">      ████████▀▀     ████     ▀▀████████      </text>
-<text x="213.4" y="2194.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">    ▄███████▄        ████        ▄███████▄    </text>
-<text x="213.4" y="2201.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">    ▀██▀███████▄     ████     ▄███████▀██▀    </text>
-<text x="213.4" y="2208.9" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">          ▀▀██████▄▄ ████ ▄▄██████▀▀          </text>
-<text x="213.4" y="2216.3" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">              ▀▀██████████████▀▀              </text>
-<text x="213.4" y="2223.7" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">                  ▀████████▀                  </text>
-<text x="213.4" y="2231.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">                     ████                     </text>
-<text x="213.4" y="2238.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#9fc3ff">                      ▀▀                      </text>
-</g>
-<text x="310" y="2264.2" text-anchor="middle" font-family="'Courier New', monospace" font-size="11.5" letter-spacing="2" fill="#c9d4ee" opacity="0">unity<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.86;0.98;1" dur="2.4s" fill="freeze"/></text>
-<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.86;0.96;1" dur="2.4s" fill="freeze"/>
-<text x="423.4" y="2083.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">    ▄▄▄████████████████████████████████▄▄▄    </text>
-<text x="423.4" y="2090.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">  ▄████████████████████████████████████████▄  </text>
-<text x="423.4" y="2097.9" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff"> ████▀                                  ▀████ </text>
-<text x="423.4" y="2105.3" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">▄███                                      ███▄</text>
-<text x="423.4" y="2112.7" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">████                                      ████</text>
-<text x="423.4" y="2120.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">████                                      ████</text>
-<text x="423.4" y="2127.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">████                                      ████</text>
-<text x="423.4" y="2134.9" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">████                                      ████</text>
-<text x="423.4" y="2142.3" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">████                                      ████</text>
-<text x="423.4" y="2149.7" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">████                                      ████</text>
-<text x="423.4" y="2157.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">████                                      ████</text>
-<text x="423.4" y="2164.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">████                                      ████</text>
-<text x="423.4" y="2171.9" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">████                                      ████</text>
-<text x="423.4" y="2179.3" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">████                                      ████</text>
-<text x="423.4" y="2186.7" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">████                                      ████</text>
-<text x="423.4" y="2194.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">████                                      ████</text>
-<text x="423.4" y="2201.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">████                                      ████</text>
-<text x="423.4" y="2208.9" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">████                                      ████</text>
-<text x="423.4" y="2216.3" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">▀███                                      ███▀</text>
-<text x="423.4" y="2223.7" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff"> ████▄                                  ▄████ </text>
-<text x="423.4" y="2231.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">  ▀████████████████████████████████████████▀  </text>
-<text x="423.4" y="2238.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#c4a8ff">    ▀▀▀████████████████████████████████▀▀▀    </text>
-</g>
-<text x="520" y="2165.7999999999997" text-anchor="middle" font-family="'Courier New', monospace" font-size="15" font-weight="bold" fill="#c4a8ff" opacity="0">Ae<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.94;1.02;1" dur="2.4s" fill="freeze"/></text>
-<text x="520" y="2264.2" text-anchor="middle" font-family="'Courier New', monospace" font-size="11.5" letter-spacing="2" fill="#c9d4ee" opacity="0">after effects<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.90;1.02;1" dur="2.4s" fill="freeze"/></text>
-<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.90;1.00;1" dur="2.4s" fill="freeze"/>
-<text x="628.4" y="2083.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">    ▄▄▄████████████████████████████████▄▄▄    </text>
-<text x="628.4" y="2090.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">  ▄████████████████████████████████████████▄  </text>
-<text x="628.4" y="2097.9" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff"> ████▀                                  ▀████ </text>
-<text x="628.4" y="2105.3" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">▄███                                      ███▄</text>
-<text x="628.4" y="2112.7" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">████                                      ████</text>
-<text x="628.4" y="2120.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">████                                      ████</text>
-<text x="628.4" y="2127.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">████                                      ████</text>
-<text x="628.4" y="2134.9" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">████                                      ████</text>
-<text x="628.4" y="2142.3" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">████                                      ████</text>
-<text x="628.4" y="2149.7" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">████                                      ████</text>
-<text x="628.4" y="2157.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">████                                      ████</text>
-<text x="628.4" y="2164.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">████                                      ████</text>
-<text x="628.4" y="2171.9" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">████                                      ████</text>
-<text x="628.4" y="2179.3" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">████                                      ████</text>
-<text x="628.4" y="2186.7" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">████                                      ████</text>
-<text x="628.4" y="2194.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">████                                      ████</text>
-<text x="628.4" y="2201.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">████                                      ████</text>
-<text x="628.4" y="2208.9" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">████                                      ████</text>
-<text x="628.4" y="2216.3" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">▀███                                      ███▀</text>
-<text x="628.4" y="2223.7" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff"> ████▄                                  ▄████ </text>
-<text x="628.4" y="2231.1" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">  ▀████████████████████████████████████████▀  </text>
-<text x="628.4" y="2238.5" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#a88bff">    ▀▀▀████████████████████████████████▀▀▀    </text>
+<text x="520" y="2050.2" text-anchor="middle" font-family="'Courier New', monospace" font-size="11.5" letter-spacing="2" fill="#c9d4ee" opacity="0">unity<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.74;0.86;1" dur="2.4s" fill="freeze"/></text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.74;0.84;1" dur="2.4s" fill="freeze"/>
+<text x="628.4" y="1865.4" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">       ▄▄▄▄████████████████████████▄▄▄▄       </text>
+<text x="628.4" y="1872.8" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">    ▄████████████████████████████████████▄    </text>
+<text x="628.4" y="1880.2" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">  ▄████▀                              ▀████▄  </text>
+<text x="628.4" y="1887.6" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6"> ▄███▀                                  ▀███▄ </text>
+<text x="628.4" y="1895.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6"> ███              ▄▄█████▄▄               ███ </text>
+<text x="628.4" y="1902.4" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">▄███           ▄▄███████████▄▄            ███▄</text>
+<text x="628.4" y="1909.8" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████           ███▀   ▀   ▀███            ████</text>
+<text x="628.4" y="1917.2" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████      ██▄▄                 ▄▄██       ████</text>
+<text x="628.4" y="1924.6" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████      ▀████▄▄           ▄▄████▀       ████</text>
+<text x="628.4" y="1932.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████        ▀▀█████▄▄   ▄▄█████▀▀         ████</text>
+<text x="628.4" y="1939.4" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████     ▄▄▄▄   ▀▀█████████▀▀   ▄▄▄▄      ████</text>
+<text x="628.4" y="1946.8" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████     ████      ▀▀███▀▀      ████      ████</text>
+<text x="628.4" y="1954.2" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████     ████        ███        ████      ████</text>
+<text x="628.4" y="1961.6" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████     ████▄       ███       ▄████      ████</text>
+<text x="628.4" y="1969.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████     ▀████▄      ███      ▄████▀      ████</text>
+<text x="628.4" y="1976.4" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████      ▀█████▄▄   ███   ▄▄█████▀       ████</text>
+<text x="628.4" y="1983.8" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">████         ▀▀███▀  ███  ▀███▀▀          ████</text>
+<text x="628.4" y="1991.2" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">▀███                 ███                  ███▀</text>
+<text x="628.4" y="1998.6" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6"> ███                 ▀▀▀                  ███ </text>
+<text x="628.4" y="2006.0" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6"> ▀███▄                                  ▄███▀ </text>
+<text x="628.4" y="2013.4" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">  ▀████▄                              ▄████▀  </text>
+<text x="628.4" y="2020.8" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">    ▀████████████████████████████████████▀    </text>
+<text x="628.4" y="2028.2" xml:space="preserve" font-family="'Courier New', monospace" font-size="7.0" fill="#4dd8e6">       ▀▀▀▀████████████████████████▀▀▀▀       </text>
 </g>
 <text x="725" y="2165.7999999999997" text-anchor="middle" font-family="'Courier New', monospace" font-size="15" font-weight="bold" fill="#a88bff" opacity="0">Pr<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.98;1.06;1" dur="2.4s" fill="freeze"/></text>
 <text x="725" y="2264.2" text-anchor="middle" font-family="'Courier New', monospace" font-size="11.5" letter-spacing="2" fill="#c9d4ee" opacity="0">premiere pro<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.94;1.06;1" dur="2.4s" fill="freeze"/></text>
