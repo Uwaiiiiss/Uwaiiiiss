@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Uwaiiiiss/Uwaiiiiss/output/contribution-rose.svg" width="840" alt="Contribution rose" />
+  <img src="./bloom-story.svg" width="840" alt="A seed falls, sprouts, and blooms into an ASCII flower — Uwais" />
 </p>
 
 <!---
