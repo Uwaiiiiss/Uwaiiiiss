@@ -1,14 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Uwaiiiiss/Uwaiiiiss/main/Twinkling%20Crescent%20Moon%20Grid.gif" alt="Crescent moon under twinkling stars" width="240" />
+<img src="./Uwais Led.svg" alt="Uwais" width="656" />
 
-<table><tr><td><pre>
- _   _ __        __    _    ___ ____
-| | | |\ \      / /   / \  |_ _/ ___|
-| | | | \ \ /\ / /   / _ \  | |\___ \
-| |_| |  \ V  V /   / ___ \ | | ___) |
- \___/    \_/\_/   /_/   \_\___|____/
-</pre></td></tr></table>
+<br />
 
 <a href="https://github.com/Uwaiiiiss">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=14&amp;duration=2800&amp;pause=1200&amp;color=E4E4E7&amp;center=true&amp;vCenter=true&amp;width=540&amp;lines=PS+C%3A%5CUwais%3E+growing%2C+one+commit+at+a+time_;PS+C%3A%5CUwais%3E+most+productive+after+midnight_;PS+C%3A%5CUwais%3E+vibecoder+%C2%B7+building+things+that+feel+alive_" alt="Typing PowerShell prompt" />
